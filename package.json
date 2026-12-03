@@ -43,7 +43,7 @@
     "@stryker-mutator/vitest-runner": ">=10.1.1",
     "@tsconfig/node26": ">=26.0.2",
     "@tsconfig/strictest": ">=2.0.9",
-    "@types/node": ">=26.6.6",
+    "@types/node": ">=26.6.11",
     "@vitest/coverage-istanbul": ">=5.1.2",
     "eslint": ">=10.15.0",
     "eslint-plugin-astro": ">=3.2.1",
