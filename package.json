@@ -54,7 +54,7 @@
     "eslint-plugin-package-json": ">=1.14.0",
     "eslint-plugin-perfectionist": ">=5.14.0",
     "eslint-plugin-react-hooks": ">=7.1.1",
-    "eslint-plugin-toml": ">=1.5.0",
+    "eslint-plugin-toml": ">=1.5.1",
     "eslint-plugin-yml": ">=3.10.0",
     "happy-dom": ">=21.0.4",
     "jiti": ">=2.7.0",
