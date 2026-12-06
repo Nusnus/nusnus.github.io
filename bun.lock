@@ -28,7 +28,7 @@
         "eslint-plugin-package-json": ">=1.14.0",
         "eslint-plugin-perfectionist": ">=5.14.0",
         "eslint-plugin-react-hooks": ">=7.1.1",
-        "eslint-plugin-toml": ">=1.5.0",
+        "eslint-plugin-toml": ">=1.5.1",
         "eslint-plugin-yml": ">=3.10.0",
         "happy-dom": ">=21.0.4",
         "jiti": ">=2.7.0",
@@ -1470,7 +1470,7 @@
 
     "eslint-plugin-react-x": ["eslint-plugin-react-x@5.30.7", "", { "dependencies": { "@eslint-react/ast": "5.30.7", "@eslint-react/core": "5.30.7", "@eslint-react/eslint": "5.30.7", "@eslint-react/jsx": "5.30.7", "@eslint-react/shared": "5.30.7", "@eslint-react/var": "5.30.7", "@typescript-eslint/scope-manager": "^8.74.0", "@typescript-eslint/types": "^8.74.0", "@typescript-eslint/utils": "^8.74.0", "compare-versions": "^6.1.1", "string-ts": "^2.4.0", "ts-api-utils": "^2.5.0", "ts-pattern": "^5.9.2" }, "peerDependencies": { "eslint": "*", "typescript": "*" }, "optionalPeers": ["eslint"] }, "sha512-K+4FRIm1WFuBm4/OgQa0f0bMEJWComXYOjwXLo0uado3I0LKk8slun/m8IU2YNmd4Nh+KedF0kr4CKiaaYw6NQ=="],
 
-    "eslint-plugin-toml": ["eslint-plugin-toml@1.5.0", "", { "dependencies": { "@eslint/core": "^1.0.1", "@eslint/plugin-kit": "^0.7.0", "@ota-meshi/ast-token-store": "^0.3.0", "debug": "^4.1.1", "toml-eslint-parser": "^1.0.1" }, "peerDependencies": { "eslint": ">=9.38.0" } }, "sha512-qBjRywEkKxO2uYOjus//6GVF1r+Hg5QDkRO8RTY6XcaXgWfBU0DhwpFmJa2Ljf0Sz49r7DdZlpKwwHmJ4nmH1Q=="],
+    "eslint-plugin-toml": ["eslint-plugin-toml@1.5.1", "", { "dependencies": { "@eslint/core": "^1.0.1", "@eslint/plugin-kit": "^0.7.0", "@ota-meshi/ast-token-store": "^0.3.0", "debug": "^4.1.1", "toml-eslint-parser": "^1.0.1" }, "peerDependencies": { "eslint": ">=9.38.0" } }, "sha512-DxlqVkmDJu8j5Qxba3snQcDd0qoleFRKV9CNObqS76M5seXhpq4Kpj3TzDS0MSf/gV3pvMOF5NCouCi0h5/tlw=="],
 
     "eslint-plugin-yml": ["eslint-plugin-yml@3.10.0", "", { "dependencies": { "@eslint/core": "^1.0.1", "@eslint/plugin-kit": "^0.7.0", "@ota-meshi/ast-token-store": "^0.3.0", "diff-sequences": "^29.0.0", "escape-string-regexp": "5.0.0", "natural-compare": "^1.4.0", "yaml-eslint-parser": "^2.0.0" }, "peerDependencies": { "eslint": ">=9.38.0" } }, "sha512-9Qfg0JMZ0YUPa/m6FwWhzKFDwXf/oGnM+EvTzRkM72UccHuzCFk/L77R6qtABZ/As/UJVvx1lYYcbwgO+gcioA=="],
 
