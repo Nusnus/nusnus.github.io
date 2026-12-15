@@ -59,7 +59,7 @@
     "happy-dom": ">=21.0.4",
     "jiti": ">=2.7.0",
     "knip": ">=6.52.0",
-    "lefthook": ">=2.3.1",
+    "lefthook": ">=2.3.2",
     "msw": ">=3.0.9",
     "prettier": ">=3.10.2",
     "prettier-plugin-astro": "~0.14.1",
