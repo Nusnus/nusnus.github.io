@@ -67,7 +67,7 @@
     "prettier-plugin-sh": ">=0.20.2",
     "prettier-plugin-tailwindcss": ">=0.8.1",
     "prettier-plugin-toml": ">=4.1.0",
-    "renovate": ">=45.43.4",
+    "renovate": ">=45.43.5",
     "tailwind-csstree": ">=0.4.4",
     "typescript": "~6.0.3",
     "typescript-eslint": ">=8.72.2",
