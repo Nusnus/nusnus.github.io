@@ -70,7 +70,7 @@
     "renovate": ">=45.43.5",
     "tailwind-csstree": ">=0.4.4",
     "typescript": "~6.0.3",
-    "typescript-eslint": ">=8.72.2",
+    "typescript-eslint": ">=8.76.0",
     "vitest": ">=5.1.2"
   }
 }
