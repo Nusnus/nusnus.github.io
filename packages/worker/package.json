@@ -16,6 +16,6 @@
   "devDependencies": {
     "@msw/cloudflare": ">=0.2.0",
     "msw": ">=3.0.13",
-    "wrangler": ">=4.176.0"
+    "wrangler": ">=4.176.2"
   }
 }
